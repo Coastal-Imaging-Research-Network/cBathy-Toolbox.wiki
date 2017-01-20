@@ -31,4 +31,4 @@ The fDependent structure contains output from cBathy phase 1 in which all result
 The fCombined sub-­‐structure contains the phase 2 results from the cBathy algorithm. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined-sub-structure).
 
 ### runningAverage
-The runningAverage sub-­‐structure contains results from the Kalman filter stage, phase 3 of the cBathy algorithm. It is discussed in detail [here]().
+The runningAverage sub-­‐structure contains results from the Kalman filter stage, phase 3 of the cBathy algorithm. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage-sub-structure).
