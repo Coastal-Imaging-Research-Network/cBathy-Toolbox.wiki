@@ -4,9 +4,26 @@ Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and 
 
 2. [Background](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Background)
 
-    This section describes background about the complications of bathymetry estimation from optical sensors and the principles adopted by cBathy.
+This section describes background about the complications of bathymetry estimation from optical sensors and the principles adopted by cBathy.
 
 3. [cBathy Algorithm](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/cBathy-Algorithm)
+
 This section describes the principles for design of the sampling array and analysis design and discusses the three phases of analysis and the corresponding nature of the bathy structure that is the output by cBathy.
 
-4. Appendix A: Example Pixel Collection m-file
+4. [The Process Error]
+
+This section describes the process error that is required for Kalman filtering. 
+
+5. [The Settings File]
+
+This section discusses the settings file that is used to configure the analysis for any new site.
+
+6. [Parallel Processing]
+
+This section gives a short note on using cBathy with a parallel processing version of MATLAB.
+
+7. [Debugging]
+
+This section contains a lengthy description of debugging support in cBathy
+
+8. Appendix A: Example Pixel Collection m-file
