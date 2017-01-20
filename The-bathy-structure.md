@@ -1,0 +1,34 @@
+The bathy variable that is returned by the cBathy algorithms is a compact structure that contains all of the relevant analysis results in one place. The overall structure contains six initial fields that document the analysis details, followed by three sub-­‐ structures, one for each phase in the analysis. An example of the format of the bathy structure is:
+    bathy =
+
+    epoch: '1285174800' 
+    sName: [1x64 char]
+    params: [1x1 struct]
+    tide: [1x1 struct] xm: [1x43 double] ym: [1x41 double]
+    fDependent: [1x1 struct]
+    fCombined: [1x1 struct]
+    runningAverage: [1x1 struct]
+
+### epoch
+Epoch is simply the start time of the data run in standard Unix epoch time (seconds since midnight, January 1, 1970) but could be any time stamp you wish to use. 
+
+### sName
+sName is simply the name of the stack file that was analyzed. In the Argus case, we list the filename of the first camera encountered (usually stack data are collected across multiple cameras). 
+
+### params
+params is a sub-­‐structure that contains all the input settings from the Settings file (described in Section 5). This is stored both as a record of the parameters used and as a method to pass input variables into the analysis routines within [analyzeBathyCollect](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/analyzeBathyCollect.m).
+
+### tide
+
+### xm
+
+### ym
+
+### fDependent
+The fDependent structure contains output from cBathy phase 1 in which all results are expressed still as a function of frequency. It is discussed in detail [here]().
+
+### fCombined
+The fCombined sub-­‐structure contains the phase 2 results from the cBathy algorithm. It is discussed in detail [here]().
+
+### runningAverage
+The runningAverage sub-­‐structure contains results from the Kalman filter stage, phase 3 of the cBathy algorithm. It is discussed in detail [here]().
