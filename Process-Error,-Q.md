@@ -8,7 +8,7 @@ There is little available data from which estimates of the magnitude and environ
 
  ![alt text](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/manual/ProcessErrorEqn.jpg)
 
-Bathymetric variability was found to increase linearly with time, Δt, and with the square of the offshore wave height, and is centered as a location x<sub>O</sub> with a Gaussian form with standard deviation σ<sub>x</sub>.
+Bathymetric variability was found to increase linearly with time, Δt, and with the square of the offshore wave height, and is centered as a location x<sub>o</sub> with a Gaussian form with standard deviation σ<sub>x</sub>.
 
 The 38-­‐day bathymetric data set used to establish this form showed the largest variability to be in a narrow spatial band around the bar location at that time. However, we know that bars move in the cross-­‐shore over time so have used a user-­‐ selected broader set of values for the spatial Gaussian form (x0 = 150, σ<sub>x</sub> = 100 for Duck, NC).
 
