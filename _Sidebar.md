@@ -12,7 +12,7 @@
 
 >>[bathy Structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
 
->>>[fDependent] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent-sub-structure)
+>>>[fDependent] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent)
 
 >>>[fCombined] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined)
 
