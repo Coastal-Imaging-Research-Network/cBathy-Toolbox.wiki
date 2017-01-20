@@ -18,7 +18,7 @@
 
 >>>[runningAverage] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage)
 
->>[Process Error] ()
+>>[Process Error] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q)
 
 >[Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
