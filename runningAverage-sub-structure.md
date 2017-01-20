@@ -18,5 +18,18 @@ The runningAverage sub-­‐structure has the following fields:
 
 ### Kalman Filter Components
 The fields ‘P’, ‘Q’ and ‘K’ are components of the Kalman computation, described in section 2.3 of HPH13.
+- **K and P**
+    
+    K is the critical value and is the Kalman gain that expresses the extent to which the current estimate is believed compared to the previous running average values and depends on the ratio of the error variance on the prior estimate (P) compared to the error variance of the current estimate (hErr^2) plus P (equation (5), HPH13). So when the current estimate is much noisier than the prior, K~0 and the new bathymetry estimate is essentially ignored. But when the current estimate is much better than the prior (for some reason), K~1 and the new result is dominated by the new information. For typical conditions, after the filter has incorporated a number of collections so has stabilized, K will commonly be around 0.1 so the new results only slowly nudge the average slowly.
+
+- **Q**
+
+    ‘Q’, the process error, represents the amount that our faith in the prior running average degrades with elapsed time due to natural sediment transport and changes in morphology. The process error is discussed further [here]().
+
+### prior
+‘prior’ is simply the file name of the prior estimate used in the Kalman filter and can be used to confirm that files have been filtered in the proper order.
+
+Final running average results for any run can be nicely displayed using the routine [plotBathyCollectKalman] (cBathy-toolbox/plotBathyCollectKalman.m).
+    
 
 
