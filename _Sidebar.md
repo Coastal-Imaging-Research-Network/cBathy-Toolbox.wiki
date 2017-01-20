@@ -14,7 +14,7 @@
 
 >>[fDependent sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent-sub-structure)
 
->>[fCombined sub-structure] ()
+>>[fCombined sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined-sub-structure)
 
 >>[runningAverage sub-structure] ()
 
