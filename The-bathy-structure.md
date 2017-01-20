@@ -25,10 +25,10 @@ params is a sub-­‐structure that contains all the input settings from the Set
 ### ym
 
 ### fDependent
-The fDependent structure contains output from cBathy phase 1 in which all results are expressed still as a function of frequency. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent).
+The fDependent sub-structure contains output from cBathy phase 1 in which all results are expressed still as a function of frequency. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent).
 
 ### fCombined
-The fCombined sub-­‐structure contains the phase 2 results from the cBathy algorithm. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined).
+The fCombined sub-structure contains the phase 2 results from the cBathy algorithm. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined).
 
 ### runningAverage
-The runningAverage sub-­‐structure contains results from the Kalman filter stage, phase 3 of the cBathy algorithm. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage).
+The runningAverage sub-­structure contains results from the Kalman filter stage, phase 3 of the cBathy algorithm. It is discussed in detail [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage).
