@@ -1,6 +1,6 @@
 cBathy is based on the linear dispersion relationship: 
 
-σ<sup>2</sup>=_gk_ tanh(⁡_kh_)
+σ<sup>2</sup>=_gk_ tanh(⁡_kh_)     (1)
 
 where σ and k are the radial frequency (equals 2π the wave period, T) and radial wavenumber (equals 2π divided by the wave length, L), respectively, g is the acceleration due to gravity and h is the depth.  For the idealized lab conditions of a monochromatic wave field, the wave period and wavelength are easily identified so depth can be found as the only remaining unknown in equation (1).
 
