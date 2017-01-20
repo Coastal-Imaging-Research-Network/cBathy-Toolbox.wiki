@@ -1,0 +1,8 @@
+[Home] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki)
+
+[cBathy User Manual] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/cBathy-User-Manual)
+
+>[Introduction] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Introduction)
+
+>[Background] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Background)
+
