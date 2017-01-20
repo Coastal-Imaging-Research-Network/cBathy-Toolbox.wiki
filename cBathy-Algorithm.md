@@ -4,11 +4,11 @@ The determination of wavenumbers is carried out at an array of analysis points [
 
 1. [Sampling Array] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-Sampling-Array)
 2. [The bathy structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
-  1. [The fDependent Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent-sub-structure)
-  2. [The fCombined Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined-sub-structure)
-  3. [The runningAverage Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage-sub-structure)
-3. The Process Error, Q
-4. The Settings File
+  1. [The fDependent Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent)
+  2. [The fCombined Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined)
+  3. [The runningAverage Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage)
+3. [The Process Error] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q)
+4. [The Settings File] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
 5. Parallel code
 6. Debugging
   1. Phase 1 Debugging
