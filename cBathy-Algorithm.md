@@ -10,7 +10,7 @@ The determination of wavenumbers is carried out at an array of analysis points [
 3. [The Process Error] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q)
 4. [The Settings File] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
 5. [Parallel code] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Parallel-code)
-6. Debugging
+6. [Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging)
   1. [Phase 1 Debugging](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging-Phase-1)
   2. [Phase 2 Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging-Phase-2)
   3. [Phase 3 Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging-Phase-3)
