@@ -10,7 +10,13 @@
 
 >>[Sampling Array] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-Sampling-Array)
 
->>[the bathy structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
+>>[bathy structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
+
+>>[fDependent sub-structure] ()
+
+>>[fCombined sub-structure] ()
+
+>>[runningAverage sub-structure] ()
 
 >[Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
