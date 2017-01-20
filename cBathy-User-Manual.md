@@ -1,0 +1,12 @@
+Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and discussion of cBathy processing codes.  Click the links below for more information. Edit as necessary.
+
+1. [Introduction](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Introduction)
+
+2. [Background](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Background)
+
+    This section describes background about the complications of bathymetry estimation from optical sensors and the principles adopted by cBathy.
+
+3. [cBathy Algorithm]
+This section describes the principles for design of the sampling array and analysis design and discusses the three phases of analysis and the corresponding nature of the bathy structure that is the output by cBathy.
+
+4. 
