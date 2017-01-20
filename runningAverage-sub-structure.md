@@ -24,7 +24,7 @@ The fields ‘P’, ‘Q’ and ‘K’ are components of the Kalman computation
 
 - **Q**
 
-    ‘Q’, the process error, represents the amount that our faith in the prior running average degrades with elapsed time due to natural sediment transport and changes in morphology. The process error is discussed further [here]().
+    ‘Q’, the process error, represents the amount that our faith in the prior running average degrades with elapsed time due to natural sediment transport and changes in morphology. The process error is discussed further [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q).
 
 ### prior
 ‘prior’ is simply the file name of the prior estimate used in the Kalman filter and can be used to confirm that files have been filtered in the proper order.
