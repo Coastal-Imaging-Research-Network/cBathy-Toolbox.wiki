@@ -6,7 +6,7 @@ Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and 
 
     This section describes background about the complications of bathymetry estimation from optical sensors and the principles adopted by cBathy.
 
-3. [cBathy Algorithm]
+3. [cBathy Algorithm](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/cBathy-Algorithm)
 This section describes the principles for design of the sampling array and analysis design and discusses the three phases of analysis and the corresponding nature of the bathy structure that is the output by cBathy.
 
-4. 
+4. Appendix A: Example Pixel Collection m-file
