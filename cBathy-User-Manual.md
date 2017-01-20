@@ -10,20 +10,22 @@ This section describes background about the complications of bathymetry estimati
 
 This section describes the principles for design of the sampling array and analysis design and discusses the three phases of analysis and the corresponding nature of the bathy structure that is the output by cBathy.
 
-4. [The Process Error]
+4. [The Process Error](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q)
 
 This section describes the process error that is required for Kalman filtering. 
 
-5. [The Settings File]
+5. [The Settings File] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
 
 This section discusses the settings file that is used to configure the analysis for any new site.
 
-6. [Parallel Processing]
+6. [Parallel Processing] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Parallel-code)
 
 This section gives a short note on using cBathy with a parallel processing version of MATLAB.
 
-7. [Debugging]
+7. [Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging)
 
 This section contains a lengthy description of debugging support in cBathy
 
-8. Appendix A: Example Pixel Collection m-file
+8. [Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
+
+This section contains an example pixel collection m-file
