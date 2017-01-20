@@ -8,23 +8,30 @@ Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and 
 
 3. [cBathy Algorithm](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/cBathy-Algorithm)
 
-    This section describes the principles for design of the sampling array and analysis design and discusses the three phases of analysis and the corresponding nature of the bathy structure that is the output by cBathy.
+    This section is split up into multiple sub-sections:
+    1. [Sampling Array](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-Sampling-Array)
 
-4. [The Process Error](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q)
+        This section describes the principles for design of cBathy's sampling array and analysis design.
+    
+    2. [The `bathy` Structure](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
+        
+        This section discusses the three phases of analysis and the corresponding nature of the bathy structure that is the output by cBathy.
 
-    This section describes the process error that is required for Kalman filtering during the `runningAverage` calculation. A process error function should be developed or calibrated from the existing location specific function before the Kalman Filter component of the algorithm is run.  For example in Duck, NC, process error is a calibrated function of the offshore wave height and a grid-nodes cross-shore location.  
+    4. [The Process Error](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q)
 
-5. [The Settings File] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
+        This section describes the process error that is required for Kalman filtering during the `runningAverage` calculation. A process error function should be developed or calibrated from the existing location specific function before the Kalman Filter component of the algorithm is run.  For example in Duck, NC, process error is a calibrated function of the offshore wave height and a grid-nodes cross-shore location.  
 
-    This section discusses the settings file that is used to configure the analysis for any new site.
+    5. [The Settings File] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
 
-6. [Parallel Processing] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Parallel-code)
+        This section discusses the settings file that is used to configure the analysis for any new site.
 
-    This section gives a short note on using cBathy with a parallel processing version of MATLAB.
+    6. [Parallel Processing] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Parallel-code)
 
-7. [Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging)
+        This section gives a short note on using cBathy with a parallel processing version of MATLAB.
 
-    This section contains a lengthy description of debugging support in cBathy.
+    7. [Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging)
+
+        This section contains a lengthy description of debugging support in cBathy.
 
 8. [Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
