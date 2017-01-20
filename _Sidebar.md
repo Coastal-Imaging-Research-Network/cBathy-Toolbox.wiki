@@ -12,11 +12,11 @@
 
 >>[bathy structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
 
->>[fDependent sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent-sub-structure)
+>>>[fDependent sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent-sub-structure)
 
->>[fCombined sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined-sub-structure)
+>>>[fCombined sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined-sub-structure)
 
->>[runningAverage sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage-sub-structure)
+>>>[runningAverage sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage-sub-structure)
 
 >[Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
