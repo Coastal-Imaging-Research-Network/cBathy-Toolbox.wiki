@@ -2,7 +2,7 @@ The input data for the main cBathy analysis (m-­‐file [analyzeBathyCollect](h
 
 This user guide will assume the input to be optical data collected by Argus and the spatial array will be referred to as a suite of pixel locations4. The user is responsible for establishing the data collections at reasonable resolution. Figure 1 shows an example pixel array for Duck, NC. [Appendix A](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A) lists an m-­‐file used to create a cBathy pixel sampling array for an example Argus site.
 
-Insert Figure!!!
+![](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/manual/cBathy_SampleArray.jpg)
 
 - **Temporal sampling** at each pixel should be adequate to resolve the expected dominant ocean waves, consistent with how you would sample ocean waves with a single in situ sensor. For Argus, we use 2 Hz sampling and record lengths of 2048 points (a power of 2 to allow Fast Fourier Transforms) or approximately 17 minutes. Data runs are typically collected hourly but can be reduced to half-­‐hourly for field experiments or places where conditions (for example, tide or morphology) change rapidly.
 
