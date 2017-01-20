@@ -4,7 +4,7 @@ In debug mode, cBathy starts by producing two figures that allow you to examine 
 while the cross-­shore location of the alongshore transect is determined by `debug.TRANSECTX`. The user should set these values to be representative of where they wish to examine the waves. The figure has a 2 by 2 array of plots with the upper two showing the location of the transect pixels from within the pixel array (just to confirm the locations) and the lower two subplots showing the time stacks for the cross-‐shore (left) and alongshore (right) transects. The main diagnostic figure is the bottom left plot showing the cross-­‐shore timestack. Figure 2 shows an example stack from Duck, clearly showing the hoped for oblique trajectories of waves as they progress landward (toward the left) in time (toward
 the bottom). I have manually zoomed in on this figure to focus on a short time span so that the waves are more visible. You should ensure that you also see shoreward wave progression.
 
- ![alt text](cBathy-toolbox/manual/timestack.png 'Figure 2')
+ ![](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/manual/timestack.png)
 
 Figure 2. Representative cross-­‐shore time stack from cBathy plot figure 10,
 subplot(2,2,3). Oblique trajectories from top right to lower left correspond to waves propagating from offshore to landward (left) as time passes (lower in the figure).
@@ -14,13 +14,13 @@ normalized in the analysis so is not an issue.
 
 cBathy Figure 11 shows phase maps over the entire collection array for each of the candidate frequencies, fB, selected by the user in the settings file. User manual Figure 3 shows several example frequencies (2 out of 11 possible fB values, in this case). The main point of this figure is also to determine if the pixel stack contains wave-­‐like motions. This is confirmed by seeing full color banding in this figure showing that cBathy is detecting wave phases changing spatially through the full range from –π to π (a smooth-­‐ish transition from blue through yellow to red then a jump back to blue) with spatial scales that seem comparable to ocean wave scales. Bad data will yield colors that are not the full range or will yield patterns without wave-­‐scale features. Note that these phase maps are created for a suite of individual (single) frequencies bands in the Fourier transform, so are typically quite noisy. Thus the patterns may look less organized than you might hope for ocean waves, particularly for frequencies with little ocean energy on that day. Similarly, some high frequencies may show up with long apparent wavelengths if they correspond to harmonics of a stronger low-­‐frequency wave swell. The main point is to ensure that wave-­‐like motions are detected.
 
- ![alt text](cBathy-toolbox/manual/phaseMapDomain.jpg 'Manual Figure 3, `cBathy` Figure 11')
+ ![](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/manual/phaseMapDomain.jpg)
 
 Figure 3. Phase maps for the entire collection domain for 2 of 11 possible frequencies from an example analysis. Colors show wave phase varying reasonably from –π to π with scales typical of ocean waves, confirming that the input stack data appears to have useful signals.
 
 Continuing after the prompt by hitting carriage return, cBathy will step through the analysis locations supplied by the user showing map results for each tile and frequency as well as numerical results. An example tile map is shown in Figure 4 below and has a 2 by 2 array of subplots (note that multiple plots will be made and may be lying on top of each other). The left two subplots show the observed and modeled phase surface for the first EOF for a particular frequency while the right plots show the observed and modeled amplitude maps. The observed phase map should show a phase ramp from right to left (jumping at each transition from π to – π), illustrating shoreward propagation of the wave. The magnitude and direction of wavenumber are found from the slopes of this phase surface.
 
- ![alt text](cBathy-toolbox/manual/phaseMapDomEOFTile.png 'Manual Figure 4')
+ ![](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/manual/phaseMapDomEOFTile.png)
 
 Figure 4. Phase maps of the dominant EOF within an example analysis tile with EOF phase on the left and magnitude of the right. The observed values (upper panel) should match the modeled values (lower panel). This example is MATLAB window
 4, so corresponded to the fourth-­‐most important analysis frequency for this tile.
