@@ -8,3 +8,5 @@
 
 >[cBathy Algorithm] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/cBathy-Algorithm)
 
+>>[Sampling Array] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-Sampling-Array)
+
