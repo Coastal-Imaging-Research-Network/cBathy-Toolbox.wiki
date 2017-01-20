@@ -10,7 +10,7 @@
 
 >>[Sampling Array] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-Sampling-Array)
 
->>[bathy structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
+>>[bathy Structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
 
 >>>[fDependent] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent-sub-structure)
 
@@ -19,6 +19,8 @@
 >>>[runningAverage] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage)
 
 >>[Process Error] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Process-Error,-Q)
+
+>>[Settings File] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
 
 >[Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
