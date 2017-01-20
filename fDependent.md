@@ -17,20 +17,20 @@ The fDependent structure has the following fields:
 
 ### fB
 
-'fB' contains the actual frequencies selected at each location for each plane of analysis (final dimension of the 3D arrays). 
+`fB` contains the actual frequencies selected at each location for each plane of analysis (final dimension of the 3D arrays). 
 
 ### k
-‘k’ contains the magnitude of the wavenumber (2π divided by the wavelength)
+`k` contains the magnitude of the wavenumber (2π divided by the wavelength)
 
 ### a
-‘a’ contains the angle of wave propagation in a “from” sense, in radians (for example, a = -­‐0.5 means that those waves are arriving from 0.5 radians CW from normal (28° from the right of normal, looking offshore, since negative angles correspond to CW from the beach normal).
+`a` contains the angle of wave propagation in a “from” sense, in radians (for example, `a = -­0.5` means that those waves are arriving from 0.5 radians CW from normal (28° from the right of normal, looking offshore, since negative angles correspond to CW from the beach normal).
 
 ### htemp
-‘hTemp’ is the depth computed for this frequency-­‐wavenumber pair using equation
+`hTemp` is the depth computed for this frequency-­‐wavenumber pair using equation
 (1). These depths are not used in subsequent cBathy depth analysis but are included for diagnostic purposes.
 
 ### error metrics
-For each variable, an associated error is also computed and saved as maps of ‘kErr’,‘aErr’ and ‘hTempErr’. In addition, the skill and number of degrees of freedom of the fit are saved as ‘skill’ and ‘dof’. The skill indicates the percentage of the variance explained by fitting the local phase data to a planar surface (equation (3) in HPH13). Skill is used as a threshold quality control condition (threshold level included in the settings file). Finally, lam1 (the normalized eigenvector described in section 2.1 of HPH13) is recorded and also serves as a quality control variable to distinguish useful signals from noise.
+For each variable, an associated error is also computed and saved as maps of `kErr`,`aErr` and `hTempErr`. In addition, the skill and number of degrees of freedom of the fit are saved as `skill` and `dof`. The skill indicates the percentage of the variance explained by fitting the local phase data to a planar surface (equation (3) in HPH13). Skill is used as a threshold quality control condition (threshold level included in the settings file). Finally, lam1 (the normalized eigenvector described in section 2.1 of HPH13) is recorded and also serves as a quality control variable to distinguish useful signals from noise.
 
 ### plotting example
 Any variable can be plotted using (for example)
