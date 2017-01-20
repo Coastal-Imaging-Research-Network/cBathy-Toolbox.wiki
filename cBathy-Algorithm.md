@@ -2,11 +2,11 @@ The heart of cBathy is the determination of accurate wavenumbers for a number of
 
 The determination of wavenumbers is carried out at an array of analysis points [xm, ym] that are also user supplied. From these results, depths can be estimated using equation (1). The algorithm works in three phases and the results are stored in a bathy MATLAB structure that also has three major components (one for each phase). Details of the three algorithm phases are contained in HPH13 and won’t be described. Instead, the design of the sampling array, the details of the bathy structure, information about the process error, details of the settings file, and details about running parallel code and debugging will be described in the following sections:
 
-1. Sampling Array
-2. The bathy structure
-  1. The fDependent Sub-structure
-  2. The fCombined Sub-structure
-  3. The runningAverage Sub-structure
+1. [Sampling Array] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-Sampling-Array)
+2. [The bathy structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/The-bathy-structure)
+  1. [The fDependent Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fDependent-sub-structure)
+  2. [The fCombined Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/fCombined-sub-structure)
+  3. [The runningAverage Sub-structure] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/runningAverage-sub-structure)
 3. The Process Error, Q
 4. The Settings File
 5. Parallel code
