@@ -1,4 +1,4 @@
-Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and discussion of cBathy processing codes.  Click the links below for more information. Edit as necessary.
+Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and discussion of cBathy processing codes which can be found [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox).  Click the links below for more information. Edit as necessary.
 
 1. [Introduction](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Introduction)
 
