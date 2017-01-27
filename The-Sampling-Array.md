@@ -4,7 +4,7 @@ This user guide will assume the input to be optical data collected by Argus and 
 
 ![](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/manual/cBathy_SampleArray.jpg)
 
-Figure 1. Standard pixel array for Duck, NC. Time series are collected at every dot (half omitted for clarity). Analysis at any example location (e.g. red asterisk) is based on data from surrounding tile of pixels (green dots) of size +/-­‐Lx and Ly.
+Figure 1. Standard pixel array for Duck, NC. Time series are collected at every dot (half omitted for clarity). Analysis at any example location (e.g. red asterisk) is based on data from surrounding tile of pixels (green dots) of size +/-Lx and Ly.
 
 - **Temporal sampling** at each pixel should be adequate to resolve the expected dominant ocean waves, consistent with how you would sample ocean waves with a single in situ sensor. For Argus, we use 2 Hz sampling and record lengths of 2048 points (a power of 2 to allow Fast Fourier Transforms) or approximately 17 minutes. Data runs are typically collected hourly but can be reduced to half-hourly for field experiments or places where conditions (for example, tide or morphology) change rapidly.
 
