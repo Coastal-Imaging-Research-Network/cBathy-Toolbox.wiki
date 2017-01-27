@@ -1,4 +1,4 @@
-The bathy variable that is returned by the cBathy algorithms is a compact structure that contains all of the relevant analysis results in one place. The overall structure contains six initial fields that document the analysis details, followed by three sub-­‐ structures, one for each phase in the analysis. An example of the format of the bathy structure is:
+The bathy variable that is returned by the cBathy algorithms is a compact structure that contains all of the relevant analysis results in one place. The overall structure contains six initial fields that document the analysis details, followed by three sub-structures, one for each phase in the analysis. An example of the format of the bathy structure is:  
     bathy =
 
     epoch: '1285174800' 
