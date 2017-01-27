@@ -1,6 +1,7 @@
 The bathy variable that is returned by the cBathy algorithms is a compact structure that contains all of the relevant analysis results in one place. The overall structure contains six initial fields that document the analysis details, followed by three sub-structures, one for each phase in the analysis. An example of the format of the bathy structure is:  
-    bathy =
+    
 
+    bathy = 
     epoch: '1285174800' 
     sName: [1x64 char]
     params: [1x1 struct]
@@ -16,7 +17,7 @@ Epoch is simply the start time of the data run in standard Unix epoch time (seco
 sName is simply the name of the stack file that was analyzed. In the Argus case, we list the filename of the first camera encountered (usually stack data are collected across multiple cameras). 
 
 ### params
-params is a sub-­‐structure that contains all the input settings from the Settings file (described in Section 5). This is stored both as a record of the parameters used and as a method to pass input variables into the analysis routines within [analyzeBathyCollect](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/analyzeBathyCollect.m).
+params is a sub-structure that contains all the input settings from the Settings file (described in Section 5). This is stored both as a record of the parameters used and as a method to pass input variables into the analysis routines within [analyzeBathyCollect](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/analyzeBathyCollect.m).
 
 ### tide
 
