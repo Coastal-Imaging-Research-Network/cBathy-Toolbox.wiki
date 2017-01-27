@@ -5,7 +5,9 @@ The bathy variable that is returned by the cBathy algorithms is a compact struct
     epoch: '1285174800' 
     sName: [1x64 char]
     params: [1x1 struct]
-    tide: [1x1 struct] xm: [1x43 double] ym: [1x41 double]
+    tide: [1x1 struct]   
+    xm: [1x43 double]   
+    ym: [1x41 double]
     fDependent: [1x1 struct]
     fCombined: [1x1 struct]
     runningAverage: [1x1 struct]
