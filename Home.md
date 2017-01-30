@@ -1,6 +1,6 @@
 Welcome to the cBathy-toolbox wiki!
 
-In this wiki you will find some background and information about the cBathy algorithm, including documentation on how to run the code. Demonstrations are provided in the code repository for the [cBathy.m](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/development/democBathy.m) algorithm and for the [Kalman filtering](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/development/demoKalmanFiltering.m) process.  
+In this wiki you will find some background and information about the cBathy algorithm, including documentation on how to run the code. Demonstrations are provided in the code repository for the [cBathy](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/development/democBathy.m) algorithm and for the [Kalman filtering](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/development/demoKalmanFiltering.m) process.  
 
 For more complete information about cBathy, please see:
 
