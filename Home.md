@@ -8,4 +8,4 @@ Holman, R., N. Plant, T. Holland (2013), [cBathy: A robust algorithm for estimat
 
 This toolbox requires the [Matlab Statistics and Machine Learning Toolbox](https://www.mathworks.com/products/statistics.html)
 
-Thanks! Please click the User Manual Wiki Tab at right to get started!
+Please click the User Manual Wiki Tab at right to get started!
