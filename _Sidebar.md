@@ -34,5 +34,7 @@
 
 >>>[Phase 3 Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging-Phase-3)
 
+>[Demo](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/wiki/Demo)
+
 >[Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
