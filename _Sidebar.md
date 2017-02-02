@@ -1,7 +1,5 @@
 [Home] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki)
 
-[Readme](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/master/README.md)
-
 [cBathy User Manual] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/cBathy-User-Manual)
 
 >[Introduction] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Introduction)
