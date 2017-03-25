@@ -1,4 +1,4 @@
-Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and discussion of cBathy processing codes which can be found [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox).  Click the links below for more information. Edit as necessary.
+Welcome to the cBathy User Manual, a source for information to get you estimating bathymetry. The cBathy processing code can be found [here](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox).  Click the links below for more information. Edit as necessary.
 
 1. [Introduction](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Introduction)
 
@@ -21,18 +21,18 @@ Welcome to the cBathy-Toolbox wiki! This wiki is designed for documentation and 
 
         This section describes the process error that is required for Kalman filtering during the `runningAverage` calculation. A process error function should be developed or calibrated from the existing location specific function before the Kalman Filter component of the algorithm is run.  For example in Duck, NC, process error is a calibrated function of the offshore wave height and a grid-nodes cross-shore location.  
 
-    5. [The Settings File] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
+    5. [The Settings File](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File)
 
         This section discusses the settings file that is used to configure the analysis for any new site.
 
-    6. [Parallel Processing] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Parallel-code)
+    6. [Parallel Processing](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Parallel-code)
 
         This section gives a short note on using cBathy with a parallel processing version of MATLAB.
 
-    7. [Debugging] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging)
+    7. [Debugging](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Debugging)
 
         This section contains a lengthy description of debugging support in cBathy.
 
-8. [Appendix A] (https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
+8. [Appendix A](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
     This section contains an example pixel collection m-file.
