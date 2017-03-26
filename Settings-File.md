@@ -3,7 +3,8 @@ The settings file contains all the site-­‐specific analysis parameter in one 
 For Argus, settings files are m-­‐files that are stored in the directory cBathy/SETTINGS/ and are named after the Argus station name. For example, for the site argus02a (our name for Duck), the m-­‐file is called argus02a and has the following content:
 
     ######################################################
-    %%% Site-specific Inputs params.stationStr = 'argus02a';
+    %%% Site-specific Inputs 
+    params.stationStr = 'argus02a';
     params.dxm = 10;  % analysis domain spacing in x 
     params.dym = 25;                     % analysis domain spacing in y 
     params.xyMinMax = [80 500 0 1000];   % min, max of x, then y
