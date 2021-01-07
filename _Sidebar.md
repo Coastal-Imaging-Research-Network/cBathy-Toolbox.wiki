@@ -36,3 +36,5 @@
 
 >[Appendix A](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-A)
 
+>>[Appendix B: Version Comparison](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Appendix-B)
+
