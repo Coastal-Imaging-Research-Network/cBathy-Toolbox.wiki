@@ -23,4 +23,4 @@ The fCombined sub-­‐structure has the following fields:
 
 Note that results from phase 1 and 2 will be tide-­‐corrected (i.e. adjusted to the local vertical datum) if the value of `bathy.tide.zt` is other than `nan`. In other words, a time series plot of depth estimates over a tidal cycle should show a constant value.
 
-Final `fCombined` results for any run can be nicely displayed using the routine [plotBathyCollect](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/2afeac64904fe39ed4ca4fd68a549997b6cf9327/plotBathyCollect.m).
+Final `fCombined` results for any run can be nicely displayed using the routine [plotBathyCollect](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/master/plotBathyCollect.m).
