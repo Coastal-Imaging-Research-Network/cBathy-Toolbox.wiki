@@ -40,16 +40,16 @@ For each variable, an associated error is also computed and saved as maps of `kE
 Five new sub-fields have been added in version 2.0.
 
 ### NPixel
-NPixels shows the number of pixels used in each tile, i.e. for each computation of k-alpha at any xm-ym.  In contrast to version 1.0, version 2.0 uses variable size tiles depending on the expected wavelength of the waves being analyzed.
+`NPixels` shows the number of pixels used in each tile, i.e. for each computation of k-alpha at any xm-ym.  In contrast to version 1.0, version 2.0 uses variable size tiles depending on the expected wavelength of the waves being analyzed.
 
 ### NCalls
-NCalls simply counts the number of iterations for the nonlinear fitting at each analysis location and was used to guide efficiency.  
+`NCalls` simply counts the number of iterations for the nonlinear fitting at each analysis location and was used to guide efficiency.  
 
 ### kSeed and aSeed
-Version 2.0 includes a much-improved algorithm for finding seed values of k and alpha for the nonlinear search.  These values are records in the fields kSeed and aSeed to help understand the performance of this seed algorithm.
+Version 2.0 includes a much-improved algorithm for finding seed values of k and alpha for the nonlinear search.  These values are records in the fields `kSeed` and `aSeed` to help understand the performance of this seed algorithm.
 
 ### camUsed
-camUsed shows which camera was used for each tile.  This is mostly relevant at camera seams where more than one camera spans the tile and only the dominant camera is used.
+`camUsed` shows which camera was used for each tile.  This is mostly relevant at camera seams where more than one camera spans the tile and only the dominant camera is used.
 
 ### plotting example
 Any variable can be plotted using (for example)
