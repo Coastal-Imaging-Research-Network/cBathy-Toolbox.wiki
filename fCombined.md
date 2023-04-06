@@ -7,6 +7,7 @@ The fCombined sub-­‐structure has the following fields:
     h: [41x43 double] 
     hErr: [41x43 double] 
     J: [41x43 double]
+    fBar: [41x43 double]
 
 ### h 
 `h` is the best estimate of depth
@@ -16,6 +17,9 @@ The fCombined sub-­‐structure has the following fields:
 
 ### J
 `J` is the Jacobian returned by the nonlinear fitting routine.
+
+### fBar
+`fBar` is the average frequency used for each tile, dependent on a weighted average of the four fB values from Phase I.
 
 Note that results from phase 1 and 2 will be tide-­‐corrected (i.e. adjusted to the local vertical datum) if the value of `bathy.tide.zt` is other than `nan`. In other words, a time series plot of depth estimates over a tidal cycle should show a constant value.
 
