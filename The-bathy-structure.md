@@ -26,7 +26,7 @@ The `bathy` variable that is returned by the cBathy algorithms is a compact stru
 `sName` is simply the name of the stack file that was analyzed. In the Argus case, we list the filename of the first camera encountered (usually stack data are collected across multiple cameras). 
 
 ### params
-`params` is a sub-structure that contains all the input settings from the [Settings file](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File). This is stored both as a record of the parameters used and as a method to pass input variables into the analysis routines within [analyzeBathyCollect](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/analyzeBathyCollect.m).
+`params` is a sub-structure that contains all the input settings from the [Settings file](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/wiki/Settings-File). This is stored both as a record of the parameters used and as a method to pass input variables into the analysis routines within [analyzeBathyCollect](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/master/analyzeBathyCollect.m).
 
 ### ver and matVer
 `ver` is the chosen version of cBathy while `matVer` is the chosen version of Matlab that was used.
