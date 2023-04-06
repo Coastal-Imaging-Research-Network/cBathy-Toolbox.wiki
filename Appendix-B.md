@@ -14,10 +14,9 @@ revisions, describing in detail the differences between each.
 
 -   Version 1.1 can also be found in CIRN's GitHub repository
 
--   Version 1.2 is the current master branch of CIRN's GitHub repository
+-   Version 1.2 can also be found in CIRN's GitHub repository
 
--   Version 2.0 is a composite update that we propose as the new
-    default.
+-   Version 2.0 is the current master branch of CIRN's GitHub repository.
 
 Below we summarize the elements of the original 1.0 algorithm plus the
 various significant updates. We then give a more detailed examination of
