@@ -22,7 +22,7 @@ cBathy Figure 11 shows phase maps over the entire collection array for each of t
 
 Continuing after the prompt by hitting carriage return, cBathy will step through the analysis locations supplied by the user showing map results for each tile and frequency as well as numerical results. An example tile map is shown in Figure 4 below and has a 2 by 2 array of subplots (note that multiple plots will be made and may be lying on top of each other). The left two subplots show the observed and modeled phase surface for the first EOF for a particular frequency while the right plots show the observed and modeled amplitude maps. The observed phase map should show a phase ramp from right to left (jumping at each transition from π to – π), illustrating shoreward propagation of the wave. The magnitude and direction of wavenumber are found from the slopes of this phase surface.
 
- ![](https://github.com/Coastal-Imaging-Research-Network/cBathy-toolbox/blob/master/manual/phaseMapDomain.jpg)
+ ![](https://github.com/Coastal-Imaging-Research-Network/cBathy-Toolbox/blob/version-2.0/manual/cBathy_fig3.png)
 
 Figure 3. Phase maps for the entire collection domain for 2 of 11 possible frequencies from an example analysis. Colors show wave phase varying reasonably from –π to π with scales typical of ocean waves, confirming that the input stack data appears to have useful signals. Note that the higher frequency waves in the right panel have shorter wavelengths than the lower frequency waves on the left panel, consistent with the dispersion relationship.
 
